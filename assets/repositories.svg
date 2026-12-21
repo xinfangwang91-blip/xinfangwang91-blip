@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 106 30" width="106" height="30">
+  <title>Repositories</title>
+  <style>svg{color:#434343}@media(prefers-color-scheme:dark){svg{color:#ddd}}</style>
+  <text x="7" y="19.7" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" letter-spacing=".24" fill="currentColor">Repositories</text>
+  <path d="M90 18l7-7h-6m6 0v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
