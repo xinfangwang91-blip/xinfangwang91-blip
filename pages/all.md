@@ -8,4 +8,4 @@
 
 [**notes**　手记](notes.md)　整理中
 
-[玩一玩糖粉主页 ↗](sugar.md)
+[玩一玩糖粉主页 ↗](https://xinfangwang91-blip.github.io/xinfangwang91-blip/)　·　[玩法](sugar.md)
