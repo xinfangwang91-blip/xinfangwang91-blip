@@ -2,7 +2,7 @@
 
 # all
 
-[**projects**　项目](projects.md)　整理中
+[**projects**　项目](projects.md)　[Agent Eval Studio](https://github.com/xinfangwang91-blip/agent-eval-studio)　·　[在线体验 ↗](https://xinfangwang91-blip.github.io/agent-eval-studio/)
 
 [**writing**　文章](writing.md)　整理中
 
